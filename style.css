@@ -1,0 +1,93 @@
+body {
+  background-image: url(https://i.pinimg.com/736x/d9/10/2f/d9102ff557657b5c18a0a37477fd01bd.jpg);
+}
+
+.container {
+  margin: 20px;
+  border-radius: 4px;
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 6fr;
+  gap: 2px;
+  background-color: #ffffff;
+  padding: 2px;
+}
+
+.container>div {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.container>div.header {
+  grid-area: header;
+  text-align: center;
+  padding-top: 544px;
+  background-color: rgba(208, 255, 255, 0.829);
+  background-image: url(https://pixel.disco.nowtv.com/uuid/8476687a-49c3-462f-b75a-a8e9747b7966/LAND_16_9?language=en-GB&proposition=NOWOTT&version=7473d1f9-4d8d-3363-b275-4f32da5256ab);
+  background-repeat: no-repeat;
+}
+
+.container>div.menu {
+  grid-area: menu;
+  border-right: solid 1px;
+  padding-left: 10px;
+  border-color: rgba(0, 68, 255, 0.849);
+}
+
+.container>div.content {
+  grid-area: content;
+  padding-bottom: 90%;
+  padding-left: 10px;
+  text-indent: 6px;
+
+}
+
+.titulo1 {
+  text-align: center;
+  color: rgb(255, 255, 255);
+  text-shadow: rgb(255, 0, 0) 1px 2px;
+}
+
+a {
+  color: blue;
+}
+
+a:hover {
+  color: red;
+}
+
+.container>div.footer {
+  grid-area: footer;
+  width: 100%;
+  background-color: #f1f1f1;
+  z-index: 1000;
+  text-align: center;
+}
+
+@keyframes fogo {
+  0% {
+    text-shadow: 0 0 5px rgb(0, 174, 255), 0 0 10px red, 0 0 20px rgb(0, 47, 255);
+  }
+
+  50% {
+    text-shadow: 0 0 10px red, 0 0 20px rgb(0, 47, 255), 0 0 10px rgb(0, 89, 255);
+  }
+
+  100% {
+    text-shadow: 0 0 10px rgb(0, 47, 255), 0 0 10px red, 0 0 40px rgb(0, 132, 255);
+  }
+}
+
+.titulo_fogo {
+  padding-right: 10px;
+  color: rgb(245, 0, 0);
+  width: 100%;
+  font-size: 17px;
+  text-align: center;
+  animation: fogo 1.5s infinite alternate;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
